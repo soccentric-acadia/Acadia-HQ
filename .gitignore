@@ -1,0 +1,18 @@
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.eslintcache
+.vite/
+dist/
+build/
+
+# Per-task working artifacts.
+Plan.md
+Task.md
+.venv*/
+
+# T-P34 (HQ-014): local run state (logs leak paths/stack traces)
+.run/
