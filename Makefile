@@ -2,7 +2,7 @@
 # Wraps: docker compose (Postgres/MinIO/Redis), the Python venv (api +
 # agent-gateway), and the Vue frontend. See IMPLEMENTATION_PLAN.md §0.
 
-.DEFAULT_GOAL := all
+.DEFAULT_GOAL := help
 
 SHELL := /bin/bash
 CURDIR := $(shell pwd)
