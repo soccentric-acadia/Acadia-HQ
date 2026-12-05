@@ -1,21 +1,10 @@
 # Basecamp pipeline. Stages run in order; the first failure stops the run.
+# Runs on a stock Ubuntu with make and Docker installed and the user in the
+# docker group. No sudo is used anywhere.
 version: 1
 
 stages:
-  # Docker is required to build the backend and web images.
-  - name: install-docker
-    run: |
-      if ! command -v docker >/dev/null 2>&1; then
-        curl -fsSL https://get.docker.com -o /tmp/get-docker.sh
-        if command -v sudo >/dev/null 2>&1; then
-          sudo sh /tmp/get-docker.sh
-        else
-          sh /tmp/get-docker.sh
-        fi
-      fi
-  # Create the Python venv and install the api, gateway, and web dependencies.
   - name: setup
-    run: make install
-  # Build the backend and web container images.
+    run: make setup
   - name: build
     run: make build
