@@ -1,7 +1,7 @@
 # AgentLink E2E harness (T-P16, O05/F6)
 
 Cross-repo end-to-end: **HQ (api + gateway + Postgres) <-> webconfigd (the
-real Rust daemon) over the real AgentLink gRPC** — pairing, heartbeat,
+real C++ daemon) over the real AgentLink gRPC** — pairing, heartbeat,
 signed configuration writes (T-P13 Ed25519), configuration reads, and the
 T-P11 `ssh_keys.set` command, exercised through the durable command
 gateway exactly as a production device would see them.
