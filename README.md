@@ -8,7 +8,7 @@ Acadia-HQ is the cloud fleet-management service for Acadia devices. It has a Pyt
 
 ![How Acadia-HQ fits in](docs/diagrams/system.drawio.svg)
 
-Its agent gateway serves the `AgentLink` gRPC service for devices. The current code of the other Acadia repositories has no client for it; only the older Acadia-Configuration revision that meta-acadia pins contains one (`hq-agent`).
+Its agent gateway serves the `AgentLink` gRPC service for devices. The device-side client is the restored `hq_agent` in Acadia-Configuration (pairing, heartbeat, signed configuration writes, command acks, telemetry), which is the device's HQ agent.
 
 ## Getting started
 
